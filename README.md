@@ -65,7 +65,7 @@ Open `http://localhost:5173` in your browser.
 
 ## 🌐 Live Demo
 
-https://premium-interactive-calendar.vercel.app/
+https://tuf-project-xi.vercel.app/
 
 ---
 
