@@ -75,7 +75,7 @@ const CalendarContainer: React.FC = () => {
   const handlePrevMonth = () => setCurrentMonth(subMonths(currentMonth, 1));
 
   return (
-    <div className="relative w-full h-full max-h-[95vh] lg:max-h-[85vh] bg-white rounded-2xl shadow-2xl ring-1 ring-black/5 flex flex-col overflow-hidden">
+    <div className="relative w-full h-auto md:h-full max-h-none md:max-h-[95vh] lg:max-h-[85vh] bg-white rounded-2xl shadow-2xl ring-1 ring-black/5 flex flex-col overflow-visible md:overflow-hidden">
       
       <div className="flex flex-col flex-1 min-h-0 w-full h-full md:grid md:grid-cols-5">
         
