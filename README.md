@@ -80,3 +80,5 @@ https://premium-interactive-calendar.vercel.app/
 ## 👩‍💻 Author
 
 Molly Varshney
+
+If you have suggestions, feel free to open an issue or pull request.
