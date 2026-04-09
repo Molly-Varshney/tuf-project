@@ -1,63 +1,82 @@
-# 🗓️ Premium Interactive Calendar
+# 🗓️ Interactive Calendar
 
-A high-fidelity, interactive, glassmorphic calendar application designed to replicate the tactile feedback and visual aesthetic of a physical wall calendar merged with a premium cinematic digital UI. Built with **React**, **TypeScript**, **Tailwind CSS**, and **Vite**.
+A simple and modern calendar application where users can select date ranges and add notes. The design is inspired by a real wall calendar and fits entirely within the screen.
+
+---
 
 ## ✨ Features
 
-- **Cinematic Glassmorphic UI:** Features a 2/3 split layout, blending a beautifully masked Unsplash hero image (dynamically changing per month) with a deeply saturated, frosted glass calendar panel.
-- **Smart Sticky Notes:** Select date ranges on the grid and instantly append rich sticky notes. Your notes are saved locally and fully persisted across sessions.
-- **Edge-Sliding Stickers Drawer:** Access a history of all your notes by opening the fluidly animated right-side drawer. Each "Sticker" represents a cached note with perfectly aligned indicator dots, symmetric padding, and subtle z-axis hover physics.
-- **Contextual Categorization Themes:** Organize your date selections with predefined operational themes (Work, Vacation, Personal), which smoothly transition the grid's highlight marker gradients between pastel blue, bright emerald, and light lavender!
-- **Accessibility & Keyboard Navigation:** Effortlessly drive the calendar using your keyboard. Arrow keys pan focus across grid limits, and hitting *Enter* locks in specific dates natively.
-- **Contextual Event Engine:** Displays distinct dot indicators for predefined holidays (Yellow) and personal events (Purple) accompanied by elegant hover portals/tooltips seamlessly rendered using Framer Motion.
-- **Smart Metric Calculation Pill:** Instantly computes range lengths (e.g. `Selected: 6 Days (1 Weekend)`) and pushes the grid elements dynamically so metrics never cluster text arrays.
-- **Native Print Ready:** Includes sophisticated `@media print` rules, safely stripping out rich box-shadows, animations, and image grids to render clean standard A4 calendar exports.
+* 📅 **Select Date Range**
+  Click and drag to select multiple dates.
 
-## 🛠️ Built With
+* 📝 **Add Notes**
+  Write notes for selected dates.
 
-*   **[React](https://reactjs.org/)** - Core frontend framework.
-*   **[TypeScript](https://www.typescriptlang.org/)** - Static type enforcement and interface logic.
-*   **[Vite](https://vitejs.dev/)** - Lightning fast bundler and dev server.
-*   **[Tailwind CSS](https://tailwindcss.com/)** - Utility-first styling enabling the deep glassmorphism aesthetics.
-*   **[framer-motion](https://www.framer.com/motion/)** - Orchestrating layout springs, presence exits, and z-axis depth transitions.
-*   **[date-fns](https://date-fns.org/)** - Immutable core date calculation grid mapping and complex leap year / date spanning mechanics.
+* 📂 **Notes Drawer**
+  View all saved notes in a side panel.
+  Clicking a note highlights its dates on the calendar.
 
-## 🚀 Getting Started
+* 💾 **Data Persistence**
+  Notes are saved in the browser using localStorage.
 
-### Prerequisites
+* 🎉 **Special Days**
+  Small dots indicate events or holidays with tooltips.
 
-Ensure you have [Node.js](https://nodejs.org/) installed on your machine.
+* 📊 **Range Info**
+  Shows number of days and weekends in the selected range.
 
-### Installation
+* 🖥️ **No Scroll Layout**
+  Everything fits on one screen like a real calendar.
 
-1. Clone or download this repository.
-2. Navigate into the project directory:
-   ```bash
-   cd tuf
-   ```
-3. Install project dependencies:
-   ```bash
-   npm install
-   ```
+* 📱 **Responsive Design**
+  Works on desktop and mobile devices.
 
-### Running Locally
+---
 
-To start the Vite development server:
+## 💡 Design Choices
+
+* The layout is fixed to match a real wall calendar.
+* Notes are placed in a drawer to keep the UI clean.
+* No backend is used — everything works on the frontend.
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* TypeScript
+* Tailwind CSS
+* Vite
+
+---
+
+## 🚀 How to Run Locally
+
 ```bash
+git clone https://github.com/Molly-Varshney/premium-interactive-calendar
+cd premium-interactive-calendar
+npm install
 npm run dev
 ```
-Navigate to `http://localhost:5173/` in your browser.
 
-### Building for Production
+Open `http://localhost:5173` in your browser.
 
-To create an optimized production build:
-```bash
-npm run build
-```
-This compiles the Typescript definitions and Vite executes the minification pass resulting in an optimized output in the `dist/` directory.
+---
 
-## 📝 Architecture Notes
+## 🌐 Live Demo
 
-- **CalendarContainer.tsx:** The primary layout orchestrator driving the 2/3 grid split, merging the `HeroImage` layer with the blurring effect wrapper mapping to the Grid and Header.
-- **CalendarGrid.tsx:** Handles date iterations, keyboard hooks, smart metric rendering, selection math, and complex contextual styling blocks.
-- **NotesSidebar.tsx:** Manages localized `localStorage` extraction, hydrating your parsed key arrays into the beautifully balanced visual stickers list wrapper.
+https://premium-interactive-calendar.vercel.app/
+
+---
+
+## 📁 Project Structure
+
+* `CalendarContainer.tsx` – Main layout
+* `CalendarGrid.tsx` – Calendar logic
+* `NotesSidebar.tsx` – Notes and storage
+
+---
+
+## 👩‍💻 Author
+
+Molly Varshney
